@@ -1,0 +1,7 @@
+raw/
+logs/
+*.tmp
+data/steamcharts.json
+__pycache__/
+.venv/
+.DS_Store
